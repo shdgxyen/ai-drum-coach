@@ -1,0 +1,7 @@
+# Optional camera/keypoint group. Install after requirements.txt.
+# MediaPipe depends on an OpenCV wheel; pin the single cv2 provider here and do
+# not add opencv-python or either opencv-*-headless flavor to this environment.
+# OpenCV 4.13 requires NumPy 2 or newer on Python 3.9+.
+numpy>=2,<3
+mediapipe==0.10.35
+opencv-contrib-python==4.13.0.92

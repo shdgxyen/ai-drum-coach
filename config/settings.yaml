@@ -1,0 +1,41 @@
+app:
+  title: "AI Drum Coach"
+  width: 1000
+  height: 700
+  fps: 60
+
+game:
+  bpm: 100
+  note_count: 32
+  max_hit_window_ms: 180
+  perfect_ms: 50
+  good_ms: 100
+  ok_ms: 150
+  scroll_time_ms: 2000
+
+force:
+  peak_min: 100
+  peak_max: 3000
+  weak_threshold: 0.30
+  strong_threshold: 0.85
+
+posture:
+  imu_window_before_ms: 300
+  imu_window_after_ms: 100
+  wrist_flip_roll_delta_deg: 25
+  wrist_flip_strong_delta_deg: 35
+  gyro_flip_threshold_dps: 250
+
+serial:
+  baudrate: 115200
+  timeout_s: 0.01
+
+feedback:
+  colors:
+    perfect: green
+    good: green
+    ok: yellow
+    miss: red
+    flip: purple
+    weak: blue
+    strong: orange

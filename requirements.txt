@@ -1,0 +1,5 @@
+# pygame-ce keeps the standard ``import pygame`` API and provides macOS
+# Python 3.14 wheels, unlike pygame 2.6.1.
+pygame-ce==2.5.7
+PyYAML>=6.0,<7
+pyserial>=3.5,<4

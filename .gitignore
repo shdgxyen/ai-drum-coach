@@ -1,0 +1,19 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Generated training data and downloaded ML models
+data/logs/*.json
+data/logs/*.jsonl
+models/*.task
+
+# Local editor settings
+.idea/
+.vscode/
